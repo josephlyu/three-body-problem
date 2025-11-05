@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Three Body Problem</title>
+  <meta name="description" content="An elegant visualization of gravitational chaos in deep space." />
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body ondragstart="return false">
+  <div id="app">
+    <div id="canvas-container">
+      <!-- p5.js canvas mounts here -->
+      <div id="loading">Loading…</div>
+    </div>
+
+    <header class="topbar">
+      <h1 class="title">Three Body Problem</h1>
+      <a class="info-link" href="https://en.wikipedia.org/wiki/Three-body_problem" target="_blank" rel="noreferrer">?</a>
+    </header>
+
+    <section class="controls">
+      <button id="btnPlay" class="btn-control">Pause</button>
+      <button id="btnReset" class="btn-control secondary">Reset</button>
+    </section>
+
+    <footer>
+      <span>VISUALISATION © SHANGJIE LYU 2025</span>
+    </footer>
+  </div>
+
+  <!-- p5.js -->
+  <script src="https://cdn.jsdelivr.net/npm/p5@1.9.0/lib/p5.min.js"></script>
+  <script src="script.js"></script>
+  <script>window.addEventListener("contextmenu", e => e.preventDefault());</script>
+  <script>
+    const logoFilter = "invert(100%) brightness(0.6)";
+    const linkFilter = "invert(100%) brightness(0.95)";
+    function addLogo() {
+      let logo = document.createElement("img");
+      logo.id = "portfolio-logo";
+      logo.src = "logo.png";
+      logo.style.position = "absolute";
+      logo.style.top = "1em";
+      logo.style.left = "1em";
+      logo.style.zIndex = "9999";
+      logo.style.width = "8em";
+      logo.style.height = "auto";
+      logo.style.filter = logoFilter;
+      logo.style.cursor = "pointer";
+      logo.style.imageRendering = "crisp-edges";
+      logo.addEventListener("mouseover", function () {
+        this.style.filter = linkFilter;
+      });
+      logo.addEventListener("mouseout", function () {
+        this.style.filter = logoFilter;
+      });
+      logo.addEventListener("click", function () {
+        window.location.href = "https://portfolio.shangjielyu.com/";
+      });
+      document.body.appendChild(logo);
+    }
+    addLogo();
+  </script>
+</body>
+</html>
