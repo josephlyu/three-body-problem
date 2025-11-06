@@ -1,6 +1,8 @@
 # Three Body Problem
 
-An elegant real-time visualization of gravitational chaos in deep space. Watch three celestial bodies interact through Newtonian gravity, creating unpredictable and beautiful orbital patterns.
+An interactive visualization of gravitational chaos in deep space. Watch three celestial bodies interact through Newtonian gravity, creating unpredictable and beautiful orbital patterns.
+
+![Preview](docs/og_img.png)
 
 ## Physics & Mathematics
 
